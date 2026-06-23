@@ -1,7 +1,6 @@
 # Stowarzyszenie na Rzecz Dzieci i Młodzieży — strona (React + TypeScript)
 
-Prototyp strony stowarzyszenia w kolorystyce „WordPress" (ciepła beż + zieleń + bursztyn,
-EB Garamond + JetBrains Mono). Stack: **Vite + React 18 + TypeScript**, bez zależności na router
+Prototyp strony stowarzyszenia. Stack: **Vite + React 18 + TypeScript**, bez zależności na router
 (lekka nawigacja przez Context).
 
 ## Start
@@ -40,13 +39,5 @@ src/
 Dopisz obiekt do tablicy `news` w `src/data.ts` — TypeScript wymusi poprawną kategorię
 (`'Relacja' | 'Reportaż' | 'Album'`). Nic więcej nie trzeba ruszać.
 
-## Deploy na GitHub Pages
 
-`vite.config.ts` ma `base: './'` (ścieżki względne). Zbuduj `npm run build` i opublikuj
-zawartość `/dist` (np. przez GitHub Actions albo gałąź `gh-pages`). Dla strony projektowej
-`user.github.io/repo` możesz zamiast tego ustawić `base: '/repo/'`.
 
-## Uwaga
-
-Pominąłem zakładkę „Koszty i obsługa" z prototypu HTML — to było narzędzie porównawcze dla
-zarządu, a nie część samej strony. Mogę ją dodać jako osobną podstronę, jeśli ma być w serwisie.
